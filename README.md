@@ -1,0 +1,1 @@
+"# six-sigma-dmaic-quality" 
