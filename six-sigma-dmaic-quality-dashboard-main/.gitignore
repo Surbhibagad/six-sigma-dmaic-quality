@@ -1,0 +1,20 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit and local configuration
+.streamlit/secrets.toml
+
+# Test, coverage, and editor artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db

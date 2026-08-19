@@ -1,0 +1,19 @@
+defect_type,defect_location,inspection_method,repair_cost,defect_date
+Cosmetic,Surface,Visual Inspection,350,2025-01-03
+Functional,Component,Automated Testing,1850,2025-01-08
+Structural,Internal,Manual Testing,4200,2025-01-14
+Cosmetic,Component,Visual Inspection,525,2025-01-18
+Functional,Internal,Automated Testing,2300,2025-01-24
+Structural,Surface,Manual Testing,3750,2025-01-29
+Cosmetic,Internal,Visual Inspection,680,2025-02-04
+Functional,Surface,Manual Testing,1450,2025-02-09
+Structural,Component,Automated Testing,5100,2025-02-15
+Cosmetic,Surface,Automated Testing,475,2025-02-21
+Functional,Component,Visual Inspection,1980,2025-02-26
+Structural,Internal,Automated Testing,4650,2025-03-03
+Cosmetic,Component,Manual Testing,750,2025-03-08
+Functional,Internal,Visual Inspection,2750,2025-03-14
+Structural,Surface,Automated Testing,3950,2025-03-20
+Functional,Surface,Automated Testing,1650,2025-03-25
+Cosmetic,Internal,Manual Testing,590,2025-03-29
+Structural,Component,Visual Inspection,5400,2025-04-04
